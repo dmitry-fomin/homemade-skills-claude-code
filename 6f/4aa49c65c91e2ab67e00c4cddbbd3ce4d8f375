@@ -1,0 +1,30 @@
+plugins/app-store-promo/.claude-plugin/plugin.json
+  s_f619c9984ed240::t_9989dca560fbc3 1-21
+plugins/app-store-promo/skills/promo-images/SKILL.md
+  s_f619c9984ed240::t_eb7f814f760650 1-24,26-58
+  s_f619c9984ed240::t_a301aecedf8e54 25
+.claude-plugin/marketplace.json
+  s_f619c9984ed240::t_a010fa4a4af5d8 38-47
+README.md
+  s_f619c9984ed240::t_d1aa814993a3ba 16,31
+plugins/app-store-promo/skills/promo-images/references/build_phone.py
+  s_f619c9984ed240::t_1bf2fafab752ff 1-160
+plugins/app-store-promo/skills/promo-images/references/build_tablet.py
+  s_f619c9984ed240::t_9d1609fba94ec2 1-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6f4aa49c65c91e2ab67e00c4cddbbd3ce4d8f375",
+  "prompts": {},
+  "sessions": {
+    "s_f619c9984ed240": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "153fb74a-9569-492e-9c85-4774156a1c57",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Фомин Дмитрий <fomin.dmitriy@zoloto585.ru>"
+    }
+  }
+}
