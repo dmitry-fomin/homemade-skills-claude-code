@@ -1,0 +1,21 @@
+{
+  "name": "app-store-promo",
+  "displayName": "App store promo",
+  "version": "0.1.0",
+  "description": "Store-ready screenshots and promo images for a mobile app: demo-data screenshots from a real device over adb, then framed promo shots with headlines and a banner, built with PIL.",
+  "author": {
+    "name": "Dmitry Fomin",
+    "url": "https://github.com/dmitry-fomin"
+  },
+  "homepage": "https://github.com/dmitry-fomin/homemade-skills-claude-code",
+  "repository": "https://github.com/dmitry-fomin/homemade-skills-claude-code",
+  "license": "MIT",
+  "keywords": [
+    "rustore",
+    "google-play",
+    "screenshots",
+    "promo",
+    "android",
+    "adb"
+  ]
+}

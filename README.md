@@ -13,6 +13,7 @@ Skill bodies are written in Russian, because that is the language they work with
 /plugin install image-gen@homemade-skills-claude-code
 /plugin install second-opinion@homemade-skills-claude-code
 /plugin install skill-smith@homemade-skills-claude-code
+/plugin install app-store-promo@homemade-skills-claude-code
 ```
 
 Install only what a project needs — `image-gen` wants `uv`, `A6_IMAGEGEN_API_KEY` and `OPENROUTER_API_KEY`,
@@ -27,6 +28,7 @@ Requires Claude Code v2.1.216 or later (namespaced plugin skill commands).
 | `image-gen` | `/image-gen:image-gen` | Prompt to PNG on disk — gpt-image-2 via the A6 API (default, keeps faces from a reference) or qwen-image via OpenRouter — `rembg` background removal — plus the prompting lore that makes the frames usable. Needs `uv`, `A6_IMAGEGEN_API_KEY` and `OPENROUTER_API_KEY`. |
 | `second-opinion` | `/second-opinion:ask` | Checks a risky hypothesis against a model from a different family — DeepSeek, Gemini, GPT, Grok, Qwen, or anything on OpenRouter — through one OpenAI-compatible script. The value is a second set of blind spots, so instant complete agreement is treated as suspicious. Needs `DEEPSEEK_API_KEY` or `OPENROUTER_API_KEY`. |
 | `skill-smith` | `/skill-smith:skill-smith` | Engineering discipline for Claude Code's own configuration — skills, slash commands, subagents, hooks, plugins, marketplaces, `settings.json`. Picks the mechanism before anything is written (a rule that must always hold is a hook, not a skill), takes frontmatter from the live docs instead of memory, matches the wording to the failure it fixes, and ships only after a static validator and a fresh-context trigger check. Ships `validate_skill.py`, which catches what the harness swallows silently. |
+| `app-store-promo` | `/app-store-promo:promo-images` | Store-ready pictures for a mobile app: demo-data screenshots from a real device over adb (phone mode on a tablet via `wm size`, clean status bar), then framed promo shots with headlines, floating UI cards and a banner, built with PIL. Ships working phone and tablet build scripts. Needs `adb` and Python with Pillow. |
 
 Claude also loads a skill on its own when the request matches its description, so you rarely
 need to type the command: ask for a picture and it picks the skill up.

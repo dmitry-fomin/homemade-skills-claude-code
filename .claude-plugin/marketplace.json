@@ -35,6 +35,16 @@
       "author": {
         "name": "Dmitry Fomin"
       }
+    },
+    {
+      "name": "app-store-promo",
+      "source": "./plugins/app-store-promo",
+      "description": "Store-ready screenshots and promo images for a mobile app: demo-data screenshots from a real device over adb, then framed promo shots with headlines and a banner, built with PIL.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "author": {
+        "name": "Dmitry Fomin"
+      }
     }
   ]
 }
